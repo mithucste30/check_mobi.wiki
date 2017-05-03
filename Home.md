@@ -2,11 +2,11 @@
 
 ## Resources
 * [Installation](installation)
-* [Countries List] (countries_list)
+* [Countries List](countries_list)
 * [Prefixes](prefixes)
 * [Check Number](check_number)
-* [Account Service] (account_service)
-* [SMS Service] (sms)
-* [Phone Validation Service] (phone_validation)
-* [Voice API service] (voice_api_service)
-* [Request and Response Codes] (request_response)
+* [Account Service](account_service)
+* [SMS Service](sms)
+* [Phone Validation Service](phone_validation)
+* [Voice API service](voice_api_service)
+* [Request and Response Codes](request_response)
