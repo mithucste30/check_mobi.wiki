@@ -1,3 +1,7 @@
+## Installation
+
+**Ruby version (as tested) required 2.2.0+**
+
 Add this line to your application's Gemfile:
 
 ```ruby
@@ -11,3 +15,22 @@ And then execute:
 Or install it yourself as:
 
     $ gem install check_mobi
+
+## If you are using Rails
+
+Then put it in ```config/initializers/check_mobi.rb```
+
+```ruby
+CheckMobi.configure do |config|
+  config.api_key = 'xxxx-xxxx-xxxx-xxxx'
+end
+```
+
+## If you are not using Rails
+
+```ruby
+  require 'check_mobi'
+```
+in any where in your project.
+
+**Yay!! You are good to go.**
