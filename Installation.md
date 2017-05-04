@@ -30,6 +30,7 @@ end
 
 ```ruby
   require 'check_mobi'
+  CheckMobi.api_key = 'xxxx-xxxx-xxxx-xxxx'
 ```
 in any where in your project.
 
