@@ -1,6 +1,6 @@
 ## Installation
 
-**Ruby version (as tested) required 2.2.0+**
+**Ruby version (as tested) required 2.4.0+**
 
 Add this line to your application's Gemfile:
 
