@@ -1,4 +1,4 @@
-**Whenever a request is successful you can verify like this**
+**Whenever a request is successful or not you can verify like this**
 
 ```ruby
 client = SomeClientClass.new
