@@ -15,7 +15,7 @@
 then you can get countries list like this
 
 ```ruby
-country_list = response.response_boy
+country_list = response.response_body
 ```
 while this response comes in JSON, you might want to parse that like this
 
