@@ -93,7 +93,7 @@ For more details https://checkmobi.com/documentation.html#/call-status
 
 ## 3. Hangup Call
 ```ruby
-resource = CheckMobi::Resources::Voice::HangupCall.new(req_id: 'req_id')
+client = CheckMobi::Resources::Voice::HangupCall.new(req_id: 'req_id')
 response = client.perform
 ```
 **if everything is ok,**
