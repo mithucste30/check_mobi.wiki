@@ -100,3 +100,4 @@ response = client.perform
 ```ruby
 response.status_code # => 204
 ```
+For more details https://checkmobi.com/documentation.html#/hangup_call
