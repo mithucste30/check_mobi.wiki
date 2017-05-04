@@ -16,3 +16,9 @@ response.status_code #=> 2xx or 4xx (http status code)
 ```ruby
 response.code
 ```
+
+**If the request is not successful you can get reason in plain text**
+
+```ruby
+response.reason
+```
