@@ -2,7 +2,7 @@
 ```ruby
 client = CheckMobi::Resources::SMS::Send.new(
            to: 'phone_number',
-           text: 'Hello there!!'
+           text: 'Hello there!!',
            notification_callback: 'http://some_valid_url',
            platform: 'android' # => default is 'web'. allowed values: ios, android, web, desktop
          )
