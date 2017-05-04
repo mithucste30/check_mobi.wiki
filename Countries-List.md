@@ -21,7 +21,7 @@ while this response comes in JSON, you might want to parse that like this
 
 ```ruby
 require 'json' # if you aren't using rails
-country_list = JSON.parse(response.response_boy)
+country_list = JSON.parse(response.response_body)
 ```
 
 the output might look like this,
