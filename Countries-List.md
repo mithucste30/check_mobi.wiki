@@ -3,7 +3,7 @@
 ## Create a client
 ```ruby
   CheckMobi.api_key = 'xxxx-xxxx-xxxx-xxxx' # if you are not using rails
-  client = CheckMobi::Resources::CountryList.new # #<CheckMobi::Resources::CountryList:0x000000021c7648>
+  client = CheckMobi::Resources::CountryList.new # => <CheckMobi::Resources::CountryList:0x000000021c7648>
   resposne = client.perform
 ```
 ## if everything goes right you will get response like this
