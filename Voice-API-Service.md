@@ -71,3 +71,32 @@ details = JSON.parse(response.response_body)
 ```
 
 For more info https://checkmobi.com/documentation.html#/place-call
+
+## 2. Get call details
+```ruby
+client = resource = CheckMobi::Resources::Voice::CallDetails.new(id: 'id')
+response = client.perform
+details = JSON.parse(response.response_body)
+```
+**if everything is ok,**
+```ruby
+{
+    "request_date": 1433451354,
+    "to": "+XXXXXXX",
+    "description": "MX - Orange",
+    "duration_billed": 0,
+    "charged_amount": 0,    
+    "charged_rate": 0.0371    
+}
+```
+For more details https://checkmobi.com/documentation.html#/call-status
+
+## 3. Hangup Call
+```ruby
+resource = CheckMobi::Resources::Voice::HangupCall.new(req_id: 'req_id')
+response = client.perform
+```
+**if everything is ok,**
+```ruby
+response.status_code # => 204
+```
